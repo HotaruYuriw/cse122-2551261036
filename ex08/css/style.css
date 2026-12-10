@@ -1,0 +1,89 @@
+:root {
+  --blue: #1668C1;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+}
+h1 {
+  margin: 20px 24px 16px;
+  color: var(--blue);
+}
+.dashed-line {
+  clear: both;
+  border: none;
+  border-top: 1px dashed #90959d; /* Độ dày 2px, kiểu nét đứt, màu xám */
+  margin: 28px 0;
+}
+.solid{
+  height: 4px;
+  border: 0;
+  background-color: var(--blue);
+}
+
+.layout {
+  display: flex;
+  align-items: stretch;
+}
+
+.sidebar {
+  width: 210px;
+  flex: 0 0 210px;
+  background-color: #F6FAFE;
+  color: #98989A;
+  padding: 20px 12px;
+}
+
+.sidebar-header {
+  font-size: 20px;
+  font-weight: bold;
+  padding: 0 12px 2px;
+  margin-bottom: 10px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sidebar-menu a {
+  display: block;
+  padding: 7px 14px;
+  color: var(--blue);
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  padding: 24px;
+  background-color: #f8fafc;
+}
+.Anh{
+  float: right;
+  width: 140px;
+  margin: 10px 16px 12px 20px;
+  border-radius: 8px;
+  
+}
+h2{
+    color: white;
+    background-color: var(--blue);
+    font-size:20px;
+    padding: 4px 8px;
+}
+h3{
+    color: var(--blue);
+    font-size: 18px;
+    padding: 10px 0px;
+}
