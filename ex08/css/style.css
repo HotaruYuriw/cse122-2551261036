@@ -19,7 +19,7 @@ h1 {
   clear: both;
   border: none;
   border-top: 1px dashed #90959d; /* Độ dày 2px, kiểu nét đứt, màu xám */
-  margin: 28px 0;
+  margin: 50px 20px 10px;
 }
 .solid{
   height: 4px;
@@ -86,4 +86,7 @@ h3{
     color: var(--blue);
     font-size: 18px;
     padding: 10px 0px;
+}
+p{
+    padding: 0px 0px 60px 0px;
 }
