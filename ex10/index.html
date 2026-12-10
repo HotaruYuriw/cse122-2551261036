@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form HTML5</title>
+  <style>
+    .form-group {
+      margin-bottom: 12px;
+    }
+    label {
+      display: block;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+  <form action="/submit" method="post">
+    <div class="bocuc2">
+        <div class="form-group">
+            <label for="username" class="nd">Họ và tên</label>
+            <input type="text" id="username" name="Nguyễn Văn An" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email" class="nd">Email</label>
+            <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" required>
+        </div>
+    </div>
+    <div class="bocuc2">
+        <div class="form-group">
+            <label for="tel" class="nd">Số điện thoại</label>
+            <input type="tel" id="tel" name="tel" placeholder="0987654321" required>
+        </div>
+        <div class="form-group">
+            <label for="Chude">Chủ đề</label>
+                <select id="chude" name="Chủ đề" required>
+                    <option value="">Hỏi về khoá học</option>
+                    <option value="hn">Hỗ trợ kỹ thuật</option>
+                    <option value="hcm">Khác</option>
+                </select>
+        </div>
+    </div>
+    
+    <div class="form-group">
+      <label for="feedback" class="nd">Nội dung</label>  
+        <textarea id="feedback" name="feedback" rows="4" cols="50"></textarea>
+    </div>
+
+    <div class="form-group">
+      <input type="checkbox" id="agree" name="agree">
+      <label for="agree" style="display: inline;">Tôi đồng ý nhận email phản hồi.</label>
+    </div>
+
+    <button type="submit">Gửi Liên hệ</button>
+    <button type="reset">Nhập lại</button>
+  </form>
+</body>
+</html>
