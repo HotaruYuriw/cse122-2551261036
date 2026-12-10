@@ -22,9 +22,11 @@ dan_ca.jpg).
 
 Cấu trúc thư mục 
 ex08/
-    css/
+    
+    .css/
         style.css #Nơi chứa css
-    images/
+    
+    .images/
         traucau.jpg
         comtrua.jpg
         Suc_khoe_03.jpg
@@ -32,5 +34,5 @@ ex08/
         Am_thuc.jpg
         nhac_thieu_nhi.jpg
         Nhac_dan_ca.jpg
-    index.html #file index chính
     
+    .index.html #file index chính
