@@ -1,0 +1,32 @@
+.bocuc2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px; 
+    justify-content: center;           
+    align-items: start;                
+}
+.the-form{
+    background-color:  #FFFFFF;
+    border-radius: 12px;
+    width:660px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+header{
+    background-color: #0f766e;
+    color: white;
+    padding: 16px 26px;
+}
+h1{
+    color: white;
+    font-size: 24px;
+    margin: 0 0 px;
+}
+p{
+    color: white;
+    font-size: 16px;
+    margin: 0;
+}
