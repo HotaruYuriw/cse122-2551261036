@@ -1,35 +1,54 @@
+:root {
+  --poem-background: #FFFDE7;
+  --poem-border: #9E9E9E;
+  --poem-red: #D40000;
+  --poem-pink: #FFD9E6;
+  --poem-blue: #0033CC;
+}
 
-              .khung-tho {
-                width: 640px;
-                padding: 24px;
-                background: #FFFDE7;
-                border: 1px solid #9E9E9E;
-                text-align: center;
-                margin: 20px auto;
-                display: flexbox;
-                font-family: 'Times New Roman' ;
-              }
+body {
+  margin: 0;
+  padding: 24px 0;
+  font-family: "Times New Roman", serif;
+}
 
-              h1 {
-                color: #D40000;
-                background: #FFD9E6;
-                font-size: 26px;
-                padding: 6px 0;
-                margin: 0 0 20px;
-              }
-              .khoxanh {
-                  color: #0033CC;
-                  line-height: 1.7;
-                  font-style: italic;
-              }
-              .khodo {
-                  color: #D40000;
-                  line-height: 1.7;
-                  font-style: italic;
-              }
-              hr{
-                  width: 55%;
-                  color: blue;
-                  border: none;
-                  border-top: 2px solid blue;
-              }
+.khung-tho {
+  box-sizing: border-box;
+  width: 640px;
+  max-width: calc(100% - 32px);
+  margin: 0 auto;
+  padding: 24px;
+  border: 1px solid var(--poem-border);
+  background: var(--poem-background);
+}
+
+h1 {
+  margin: 0 0 20px;
+  padding: 6px 0;
+  background: var(--poem-pink);
+  color: var(--poem-red);
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+p {
+  font-style: italic;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.khoxanh {
+  color: var(--poem-blue);
+}
+
+.khodo {
+  color: var(--poem-red);
+}
+
+hr {
+  width: 55%;
+  border: 0;
+  border-top: 1px solid var(--poem-blue);
+}
