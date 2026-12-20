@@ -30,3 +30,50 @@ p{
     font-size: 16px;
     margin: 0;
 }
+.nd{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 12px;
+}
+input:not([type="checkbox"]),
+select,
+textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0px 0px;
+    font-size: 16px;
+    border-radius: 6px;
+    box-shadow: 0 0 0;
+    margin: 0px 30px
+}
+select,#email{
+   margin: 0px -10px;
+}
+#email{
+    width: 102%;
+}
+input:not([type="checkbox"]),
+select {
+    height: 40px;
+}
+.form-group {
+    margin-bottom: 12px;
+}
+label {
+    display: block;
+    margin-bottom: 4px;
+}
+button{
+    background-color: #0f766e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    margin: 12px 10px;
+}
+#feedback{
+    width: 95%;
+}
