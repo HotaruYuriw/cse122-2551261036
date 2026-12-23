@@ -1,0 +1,63 @@
+:root {
+    --card-hover-shadow: rgba(15, 23, 42, 0.14);
+    --focus-ring: #2563eb;
+    --dark-surface: #0f172a;
+    --dark-card: #1e293b;
+    --dark-text: #e2e8f0;
+    --dark-muted: #94a3b8;
+    --dark-border: #334155;
+}
+
+.card {
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px var(--card-hover-shadow);
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.04);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
+@media (max-width: 767px) {
+    .hero-box {
+        text-align: center;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: var(--dark-surface);
+        color: var(--dark-text);
+    }
+
+    .hero-box,
+    .card {
+        background-color: var(--dark-card);
+        color: var(--dark-text);
+        border-color: var(--dark-border);
+    }
+
+    .fg-3 {
+        color: var(--dark-muted);
+    }
+}
