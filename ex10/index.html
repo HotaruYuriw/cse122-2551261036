@@ -16,7 +16,7 @@
             <div class="bocuc2">
                 <div class="form-group">
                     <label for="username" class="nd">Họ và tên</label>
-                    <input type="text" id="username" name="Nguyễn Văn A" required>
+                    <input type="text" id="username" name="username" placeholder="Nguyễn Văn An" required>
                 </div>
 
                 <div class="form-group">
@@ -27,10 +27,10 @@
             <div class="bocuc2">
                 <div class="form-group">
                     <label for="tel" class="nd">Số điện thoại</label>
-                    <input type="tel" id="tel" name="tel" placeholder="0987654321" required>
+                    <input type="tel" id="tel" name="tel" placeholder="0987 654 321" required>
                 </div>
                 <div class="form-group">
-                    <label for="Chude" class="nd">Chủ đề</label>
+                    <label for="chude" class="nd">Chủ đề</label>
                         <select id="chude" name="Chủ đề" required>
                             <option value="">Hỏi về khoá học</option>
                             <option value="hn">Hỗ trợ kỹ thuật</option>
@@ -41,7 +41,8 @@
             
             <div class="form-group">
             <label for="feedback" class="nd">Nội dung</label>  
-                <textarea id="feedback" name="feedback" rows="4" cols="50"></textarea>
+                <textarea id="feedback" name="feedback" rows="4" cols="50"
+                    placeholder="Em muốn hỏi về lịch nộp bài tập môn Lập trình Web ạ."></textarea>
             </div>
 
             <div class="form-group">
@@ -49,8 +50,10 @@
             <label for="agree" style="display: inline;">Tôi đồng ý nhận email phản hồi.</label>
             </div>
 
-            <button type="submit">Gửi Liên hệ</button>
-            <button type="reset">Nhập lại</button>
+            <div class="button-row">
+                <button type="submit">Gửi liên hệ</button>
+                <button type="reset">Nhập lại</button>
+            </div>
         </form>
   </article>
 </body>
