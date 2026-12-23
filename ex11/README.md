@@ -29,7 +29,7 @@ các tệp này hiện chưa có trong thư mục ex11.
 
 ## Hình ảnh demo
 
-Chưa có ảnh demo trong thư mục ex11.
+![Hình ảnh demo](image.png)
 
 ## Author
 
