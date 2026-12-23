@@ -5,7 +5,7 @@ HTML, Bootstrap và CSS tùy chỉnh. Giao diện có thanh điều hướng, b�
 thẻ theo lưới, hiệu ứng khi di chuột và hỗ trợ chế độ tối theo cài đặt của hệ
 điều hành.
 
-## Các điểm đến
+Các điểm đến
 
 - Vịnh Hạ Long
 - Thác Bản Giốc
@@ -30,6 +30,8 @@ ex25/
     └── 4-fansipan.jpg
 ```
 
+## Hình ảnh demo
+![Hình ảnh](image.png)
 ## Author
 
 * Name: Nguyễn Đức Huy
