@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 28px 16px;
+  min-height: 100vh;
+  background-color: #eef3f8;
+  color: #1f2933;
+  font-family: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
+}
+
+.trang-cv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 56px);
+}
+
+.the-cv {
+  width: 860px;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 36px rgba(13, 63, 122, 0.14);
+}
+
+.cot-trai {
+  padding: 32px 24px;
+  background: linear-gradient(180deg, #1565C0, #0d3f7a);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #1565C0;
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  flex-shrink: 0;
+}
+
+.ho-ten {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  color: #ffffff;
+}
+
+.chuc-danh {
+  margin: 0 0 26px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.lien-he {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  text-align: left;
+}
+
+.lien-he li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #ffffff;
+}
+
+.lien-he li:last-child {
+  margin-bottom: 0;
+}
+
+.bieu-tuong {
+  width: 16px;
+  text-align: center;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.cot-phai {
+  padding: 28px 32px;
+  background-color: #ffffff;
+}
+
+.muc-cv {
+  margin-bottom: 20px;
+}
+
+.muc-cv:last-child {
+  margin-bottom: 0;
+}
+
+.cot-phai h3 {
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #1565C0;
+  border-bottom: 2px solid #e3ebf5;
+}
+
+.cot-phai p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #334155;
+}
+
+.danh-sach-chip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background-color: #e8f1fb;
+  color: #1565C0;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.cac-lien-ket a {
+  color: #1565C0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cac-lien-ket a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 720px) {
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+
+  .cot-trai {
+    padding: 28px 20px;
+  }
+
+  .cot-phai {
+    padding: 24px 20px;
+  }
+}
