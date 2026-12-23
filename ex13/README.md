@@ -35,7 +35,7 @@ ex13/
 
 ## Hình ảnh demo
 
-Chưa có ảnh chụp demo trong thư mục ex13.
+![demo](image.png)
 
 ## Author
 
