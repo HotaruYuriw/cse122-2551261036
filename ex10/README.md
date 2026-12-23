@@ -32,7 +32,7 @@ ex10/
 
 ## Hình ảnh demo
 
-Chưa có ảnh demo trong thư mục ex10.
+![Hình ảnh demo ex10](image.png)
 
 ## Author
 

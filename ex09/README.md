@@ -21,6 +21,8 @@ Be Vietnam Pro từ Google Fonts.
 
 ```text
 ex09/
+├── css/
+│   └── style.css
 ├── index.html
 └── README.md
 ```
@@ -30,7 +32,7 @@ thư mục ex09.
 
 ## Hình ảnh demo
 
-Chưa có ảnh demo trong thư mục ex09.
+![Hình ảnh demo](image.png)
 
 ## Author
 
