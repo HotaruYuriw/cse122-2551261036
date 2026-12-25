@@ -14,7 +14,7 @@ cse122-2551261036/
 │   ├── index.html
 │   └── css/style.css
 │   └── js/script.js
-
+```
 ## Usage
 
 Mở trực tiếp trang GitHub Pages của bài muốn xem:
