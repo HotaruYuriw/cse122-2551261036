@@ -55,7 +55,7 @@ ex14/
 | `images/` | Chứa ảnh đại diện của 6 kỳ quan |
 | `README.md` | Mô tả bài thực hành và hướng dẫn sử dụng |
 ## Ảnh demo
-![Demo](image.png)
+![Demo](imagedemo.png)
 ## Author
 
 * Name: Nguyễn Đức Huy
