@@ -38,7 +38,7 @@ ex18/
 
 ## Ảnh minh họa
 
-![Bông điên điển](images/Diendien.jpg)
+![demo](image.png)
 
 ## Author
 
