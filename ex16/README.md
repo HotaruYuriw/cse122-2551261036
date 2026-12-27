@@ -10,7 +10,7 @@ Trang web mô phỏng một danh sách việc làm
 
 ## Cách chạy
 
-1. Mở thư mục `ex15`.
+1. Mở thư mục `ex16`.
 2. Mở file `index.html` bằng trình duyệt.
 
 ## Cấu trúc thư mục
