@@ -33,11 +33,12 @@ ex19/
 │   └── style.css
 └── images/
     └── muine.jpg
+    └── images.jpg
 ```
 
 ## Ảnh minh họa
 
-![Đồi cát Mũi Né](images/muine.jpg)
+![Đồi cát Mũi Né](images/image.png)
 
 ## Author
 
