@@ -19,7 +19,7 @@ Hoặc mở thư mục bằng Visual Studio Code và chạy với Live Server.
 ## Cấu trúc thư mục
 
 ```text
-ex19/
+ex20/
 ├── index.html
 ├── README.md
 ├── css/
