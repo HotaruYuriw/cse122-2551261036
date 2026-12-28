@@ -1,0 +1,80 @@
+:root {
+    --focus-ring: #16a34a;
+    --dark-surface: #0f172a;
+    --dark-card: #1e293b;
+    --dark-input: #0f172a;
+    --dark-text: #e2e8f0;
+    --dark-border: #334155;
+}
+
+.club-card {
+    max-width: 720px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.skill-fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.form-field-inline {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.form-field-inline label {
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
+@media (max-width: 576px) {
+    .card-body {
+        padding: 1.25rem;
+    }
+
+    .form-actions {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 0.75rem;
+    }
+
+    .form-actions button {
+        width: 100%;
+        margin-right: 0;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: var(--dark-surface);
+        color: var(--dark-text);
+    }
+
+    .club-card {
+        background-color: var(--dark-card);
+        color: var(--dark-text);
+        border-color: var(--dark-border);
+    }
+
+    .form-control {
+        background-color: var(--dark-input);
+        color: var(--dark-text);
+        border-color: var(--dark-border);
+    }
+
+    .form-label,
+    .skill-fieldset legend {
+        color: var(--dark-text);
+    }
+}
