@@ -44,6 +44,9 @@ Mở trực tiếp trang GitHub Pages của bài muốn xem:
 - [Bài 23](https://hotaruyuriw.github.io/cse122-2551261036/ex23/)
 - [Bài 24](https://hotaruyuriw.github.io/cse122-2551261036/ex24/)
 - [Bài 25](https://hotaruyuriw.github.io/cse122-2551261036/ex25/)
+- [Bài 26](https://hotaruyuriw.github.io/cse122-2551261036/ex26/)
+- [Bài 27](https://hotaruyuriw.github.io/cse122-2551261036/ex27/)
+- [Bài 28](https://hotaruyuriw.github.io/cse122-2551261036/ex28/)
 
 Hoặc thay `ex01` trong URL mẫu bằng mã bài tập tương ứng:
 `https://hotaruyuriw.github.io/cse122-2551261036/ex01/`.
