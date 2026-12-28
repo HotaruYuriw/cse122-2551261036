@@ -42,7 +42,8 @@ ex23/
     ├── 5-mekong.jpg
     └── 6-phong-nha.jpg
 ```
-
+## Demo
+![demo](images/image.png)
 ## Author
 
 - Name: Nguyễn Đức Huy
